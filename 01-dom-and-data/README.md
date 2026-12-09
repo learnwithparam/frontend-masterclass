@@ -17,17 +17,17 @@ But before we jump into React, Next.js, and complex frameworks, we need to under
 
 ## Explore the Code
 - Look at `index.html`. Notice there are no books inside it!
-- Look at `script.js`. See how we use `fetch()` to grab the `books.json` file, and then how much code it takes to manually create `div` elements, assign them classes, and append them using `appendChild`. (Hint: When we learn React, you'll see why we don't want to do this manually!)
+- Look at `script.js`. See how we use `fetch()` to grab the `books.json` file, and then how much code it takes to manually create `div` elements, assign them classes, and append them using `appendChild`. (Hint: When we learn React, you will see why we do not want to do this manually!)
 - Look at `style.css`. We use CSS variables (`--primary-color`) and CSS Grid (`grid-template-columns`) for a modern, framework-free layout.
 
 ## How to Run This Module
 
-Because we are using the `fetch()` API, you cannot simply double-click the `index.html` file in your file explorer. Browsers block local file fetching for security reasons (CORS policies on `file://` protocols).
+Because we are using the `fetch()` API, you cannot double-click the `index.html` file in your file explorer. Browsers block local file fetching for security reasons (CORS policies on `file://` protocols).
 
 You must run this over a local HTTP server.
 
 **Option 1: Using Node**
-If you have Node/npx installed (which you should from the backend course):
+If you have Node/npx installed (which you must from the backend course):
 ```bash
 npx serve .
 ```

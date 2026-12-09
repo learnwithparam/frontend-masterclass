@@ -31,7 +31,7 @@ No React Router needed. Next.js reads the folder structure.
 The `layout.tsx` exports a `metadata` object that sets the page title and description. Next.js injects these into `<head>` automatically.
 
 ## The Key Insight
-**View Page Source** on the catalog page. You'll see all the book data is already in the HTML. In Module 06's React SPA, View Source would show an empty `<div id="root"></div>`.
+**View Page Source** on the catalog page. You will see all the book data is already in the HTML. In Module 06's React SPA, View Source shows an empty `<div id="root"></div>`.
 
 ## How to Run
 ```bash

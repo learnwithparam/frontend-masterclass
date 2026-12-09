@@ -4,7 +4,7 @@
 
 ## The Story
 
-The admin "Add Book" form works, but validation only happens on the server — a full round-trip just to learn you forgot the title. There's no cover image upload. And too many fields in one long form intimidate new admins. Time for a multi-step book submission flow with instant client-side validation.
+The admin "Add Book" form works, but validation only happens on the server — a full round-trip just to learn you forgot the title. There is no cover image upload. And too many fields in one long form intimidate new admins. Time for a multi-step book submission flow with instant client-side validation.
 
 ## What You'll Build
 
@@ -38,7 +38,7 @@ Step 1: Details          Step 2: Cover           Step 3: Review
 One Zod schema, two environments. The client validates for instant feedback. The server validates for security. Never trust the client alone.
 
 ### Multi-Step UX
-Break overwhelming forms into digestible steps. Each step validates independently — you can't proceed without fixing errors. The progress bar shows where you are.
+Break overwhelming forms into digestible steps. Each step validates independently — you cannot proceed without fixing errors. The progress bar shows where you are.
 
 ### Accessibility
 - `aria-describedby` links error messages to fields
@@ -72,7 +72,7 @@ make smoke    # Run E2E smoke test
 
 1. **Client-only validation** — Never trust the client. Always re-validate on the server.
 2. **Missing aria-describedby** — Error messages need to be linked to their fields for screen readers.
-3. **Losing form state on back** — When going back a step, previous values should be preserved.
+3. **Losing form state on back** — When going back a step, previous values must be preserved.
 4. **No file size check** — Check file size before upload to avoid wasting bandwidth.
 
 ## What's Next

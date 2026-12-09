@@ -1,10 +1,10 @@
 # Module 11: Frontend Testing
 
-> "Code without tests is legacy code the day it's written."
+> "Code without tests is legacy code the day it is written."
 
 ## The Story
 
-A teammate changes the login server action and accidentally renames the token cookie from `token` to `auth_token`. The app looks fine locally — the teammate was still logged in from before the change. Nobody notices until a customer reports "I can't log in" three hours later. You need automated tests.
+A teammate changes the login server action and accidentally renames the token cookie from `token` to `auth_token`. The app looks fine locally — the teammate was still logged in from before the change. Nobody notices until a customer reports "I cannot log in" three hours later. You need automated tests.
 
 ## What You'll Build
 
@@ -35,7 +35,7 @@ Bad: `expect(component.state.isLoading).toBe(true)`
 Good: `expect(screen.getByText('Loading...')).toBeDefined()`
 
 ### MSW Mocks at the Network Level
-MSW intercepts `fetch` calls — your component code doesn't know it's being tested. This catches bugs that mocking `fetch` directly would miss.
+MSW intercepts `fetch` calls — your component code does not know it is being tested. This catches bugs that mocking `fetch` directly misses.
 
 ### data-testid for Stable Selectors
 CSS classes change. Text changes. `data-testid="book-card"` is a contract between your tests and your markup.
@@ -63,10 +63,10 @@ make smoke     # Run full smoke test suite
 
 ## Common Mistakes
 
-1. **Testing implementation details** — Don't test state variables or internal methods. Test what the user sees.
-2. **Mocking too much** — MSW mocks at the network level. Don't mock React hooks or internal functions.
+1. **Testing implementation details** — Do not test state variables or internal methods. Test what the user sees.
+2. **Mocking too much** — MSW mocks at the network level. Do not mock React hooks or internal functions.
 3. **Brittle selectors** — `div > span:nth-child(3)` breaks when you add a wrapper. Use `data-testid`.
-4. **No test isolation** — Each test should set up its own state. Don't depend on test execution order.
+4. **No test isolation** — Each test must set up its own state. Do not depend on test execution order.
 
 ## What's Next
 

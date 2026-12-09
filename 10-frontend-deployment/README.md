@@ -1,6 +1,6 @@
 # Module 10: Production Deployment & Observability (`10-frontend-deployment`)
 
-This is the finish line. We take the application we've built across 9 modules and ship it to production. This module mirrors `backend-masterclass/11-ship-it` — but for the frontend.
+This is the finish line. We take the application we have built across 9 modules and ship it to production. This module mirrors `backend-masterclass/11-ship-it` — but for the frontend.
 
 ## Concepts Covered
 

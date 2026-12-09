@@ -1,6 +1,6 @@
 # Module 05: Declarative UI & Utility Styling (`05-react-tailwind-foundations`)
 
-This is the moment everything changes. We've spent 4 modules writing imperative, vanilla JavaScript — manually creating DOM elements, toggling classes, and wiring up event listeners. Now we switch to **React**, where UI is a *function of state*.
+This is the moment everything changes. We have spent 4 modules writing imperative, vanilla JavaScript — manually creating DOM elements, toggling classes, and wiring up event listeners. Now we switch to **React**, where UI is a *function of state*.
 
 ## The Big Shift: Imperative → Declarative
 
@@ -24,12 +24,12 @@ function BookCard({ title, author }) {
 }
 ```
 
-You *describe* what the UI should look like. React handles creating, updating, and deleting DOM elements for you.
+You *describe* what the UI must look like. React handles creating, updating, and deleting DOM elements for you.
 
 ## Concepts Covered
 
 ### 1. Components & Props
-A React component is just a function that returns JSX. Data flows *down* via props. `BookCard` receives `title`, `author`, etc. as props and renders them.
+A React component is just a function that returns JSX. Data flows *down* via props. `BookCard` receives `title`, `author`, and so on. as props and renders them.
 
 ### 2. State (`useState`)
 `const [books, setBooks] = useState([])` — When you call `setBooks(newData)`, React automatically re-renders the component with the new data. No manual DOM manipulation.

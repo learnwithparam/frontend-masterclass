@@ -24,7 +24,7 @@ Functions marked with `'use server'` can be called from `<form action={...}>`. T
 ```typescript
 cookies().set('token', data.token, { httpOnly: true })
 ```
-Unlike `localStorage`, an httpOnly cookie cannot be read by JavaScript. It's automatically sent with every request. This prevents XSS attacks from stealing the token.
+Unlike `localStorage`, an httpOnly cookie cannot be read by JavaScript. It is automatically sent with every request. This prevents XSS attacks from stealing the token.
 
 ### 3. `revalidatePath('/')`
 After adding a book, we call `revalidatePath('/')` to tell Next.js to refetch the catalog data on the next request. This is **cache invalidation** — the hardest problem in computing, made simple.

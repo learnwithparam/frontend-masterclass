@@ -1,6 +1,6 @@
 # Module 13: Real-Time UI
 
-> "The best UIs don't make you wait. They update before you even think to refresh."
+> "The best UIs do not make you wait. They update before you even think to refresh."
 
 ## The Story
 
@@ -11,7 +11,7 @@ The bookstore catalog now shows live stock counts. When another customer buys th
 - **WebSocket client** with auto-reconnect and exponential backoff
 - **Custom hooks** (useWebSocket, useLiveStock, useLiveOrders)
 - **Hybrid SSR + WebSocket** — server-rendered initial load, live updates after
-- **Connection status indicator** — users always know if they're connected
+- **Connection status indicator** — users always know if they are connected
 - **Live order feed** — real-time admin dashboard
 
 ## Architecture
